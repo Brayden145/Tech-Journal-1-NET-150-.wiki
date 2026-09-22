@@ -6,3 +6,6 @@ The ping command was useful as it helped prove the connection between the subnet
 
 Any problems you ran into during the lab, and what troubleshooting steps you took to fix them.
 When I sent a ping between HELLO! and Ping Me it timed out so i tried pinging again and it all went through
+
+How did you connect to a router?
+We added PT-Router-NM-CFE modules to the router allowing FastEthernet on the router. With FastEthernet we could connect the routers to the switches and by giving the three FastEthernet ports different IP addresses the router could send packets from one subnetted network to another
