@@ -1,3 +1,0 @@
-1. In todays lab we tested simple network connectivity through command tools such as ping, tracert, and nslookup
-2. Ping is a useful command tool as it helps identify if there is a connectivity issue with the inputted site that was pinged. Tracert is useful as it can show where you are being routed through with the search so discrepancies can be identified.
-3. The only trouble I encountered with this lab was keeping up with all the steps and understanding how to complete the necessary steps to even begin the assignment
