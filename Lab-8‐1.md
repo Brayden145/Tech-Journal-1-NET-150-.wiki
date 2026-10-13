@@ -6,5 +6,5 @@ Ping helped show that the connection between the networks was correctly establis
 ip route show helped me see the connections between the routers and the networks
 ip route helped me configure the network using static routing
 
-ny problems within the lab
+Any problems within the lab
 I encountered no problems within the lab
