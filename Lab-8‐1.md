@@ -1,10 +1,8 @@
 One sentence summery of the lab
-I helped connect three separate networks each connected to a different router by using static routing to allowing the PC's form the networks to communicate with each other by adding NET IP's to the routers IP table
+Given two LANS with routers that are connected we used static routing to connect the two networks so that the PC's can communicate across networks
 
-Useful commands for the lab
-Ping helped show that the connection between the networks was correctly established.
-ip route show helped me see the connections between the routers and the networks
-ip route helped me configure the network using static routing
+Any commands that i found useful within the lab
+"Config" helped me enter the static routing route that I need, "show ip route" helped me verify that the static routing was correct
 
-Any problems within the lab
-I encountered no problems within the lab
+Any trouble shooting steps
+The pinging wasn't working so I used "show ip route" to check the connectivity and noticed that the inputted network address for one of the routers was incorrect.
