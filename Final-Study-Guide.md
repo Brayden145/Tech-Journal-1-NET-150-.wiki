@@ -20,6 +20,7 @@ The OSI Model breaks networking into 7 layers; the bottom 4 handle how bits phys
 
 **IPv4 Addresses**
 * 32 bits, written as 4 decimal numbers (0–255) separated by periods (dotted decimal): 192.168.1.113
+
 **Network ID vs Host ID**
 * The subnet mask determines which bits of the IP address are the network portion vs. the host portion:
 *   Bits where the mask is 1 = Network ID (identifies the subnet)
