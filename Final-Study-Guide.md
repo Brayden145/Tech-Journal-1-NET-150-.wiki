@@ -13,19 +13,23 @@ The OSI Model breaks networking into 7 layers; the bottom 4 handle how bits phys
 
 **Addressing**
 * A MAC address is 48 bits, written as 12 hexadecimal digits in 6 pairs, separated by colons or hyphens: 00:1A:2B:3C:4D:5E
+
 **OUI vs UID**
 * First 3 bytes (24 bits) = Organizationally Unique Identifier (OUI) — identifies the vendor/manufacturer (e.g., 00:1A:2B might map to a specific company, assigned by the IEEE)
 * Last 3 bytes (24 bits) = Universal/Unique Identifier (UID) — a serial number assigned by that manufacturer, unique to that specific device
+
 **IPv4 Addresses**
 * 32 bits, written as 4 decimal numbers (0–255) separated by periods (dotted decimal): 192.168.1.113
 **Network ID vs Host ID**
 * The subnet mask determines which bits of the IP address are the network portion vs. the host portion:
 *   Bits where the mask is 1 = Network ID (identifies the subnet)
 *   Bits where the mask is 0 = Host ID (identifies the specific device on that subnet)
+
 **Reserved/Private IP ranges**
 * Class A; 10.0.0.0 - 10.255.255.255; CIDR 10.0.0.0/8
 * Class B; 172.16.0.0 - 172.31.255.255; CIDR 172.16.0.0/12
 * Class C; 192.168.0.0 - 192.168.255.255; CIDR 192.168.0.0/16
+
 **Subnet Mask Allocation for hosts/VLSM**
 * VLSM (Variable Length Subnet Masking) lets you allocate different-sized subnets to different needs instead of one fixed size for the whole network — e.g., a /26 for 60 hosts and a /30 for a point-to-point router link, carved from the same address block.
 /24 | 255.255.255.0 | 256 | 254
